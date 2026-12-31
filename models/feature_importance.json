@@ -1,0 +1,126 @@
+{
+  "classifier_top_features": [
+    {
+      "feature": "num__Duration",
+      "importance": 0.5118131791383688
+    },
+    {
+      "feature": "num__charger_prev_demand_mean",
+      "importance": 0.10628752872699211
+    },
+    {
+      "feature": "num__charger_prev_demand_roll5",
+      "importance": 0.07466054363375386
+    },
+    {
+      "feature": "num__ChargerType",
+      "importance": 0.06322359812100012
+    },
+    {
+      "feature": "num__charger_prev_session_count",
+      "importance": 0.043709371830999266
+    },
+    {
+      "feature": "num__ChargerCompany",
+      "importance": 0.04291934437296385
+    },
+    {
+      "feature": "num__hour",
+      "importance": 0.03175980691923546
+    },
+    {
+      "feature": "num__day",
+      "importance": 0.023070278871381106
+    },
+    {
+      "feature": "num__month",
+      "importance": 0.020408594329000215
+    },
+    {
+      "feature": "num__day_of_week",
+      "importance": 0.013824667521738221
+    },
+    {
+      "feature": "cat__time_of_day_night",
+      "importance": 0.007233363043252685
+    },
+    {
+      "feature": "cat__time_of_day_afternoon",
+      "importance": 0.007041786820233361
+    },
+    {
+      "feature": "cat__Location_apartment",
+      "importance": 0.006260795437733193
+    },
+    {
+      "feature": "cat__time_of_day_evening",
+      "importance": 0.0056773912052000075
+    },
+    {
+      "feature": "cat__Location_hotel",
+      "importance": 0.004895895049660414
+    }
+  ],
+  "regressor_top_features": [
+    {
+      "feature": "num__Duration",
+      "importance": 1685.0
+    },
+    {
+      "feature": "num__charger_prev_demand_mean",
+      "importance": 868.0
+    },
+    {
+      "feature": "num__charger_prev_session_count",
+      "importance": 700.0
+    },
+    {
+      "feature": "num__charger_prev_demand_roll5",
+      "importance": 457.0
+    },
+    {
+      "feature": "num__hour",
+      "importance": 440.0
+    },
+    {
+      "feature": "num__month",
+      "importance": 350.0
+    },
+    {
+      "feature": "num__day",
+      "importance": 290.0
+    },
+    {
+      "feature": "num__ChargerCompany",
+      "importance": 198.0
+    },
+    {
+      "feature": "num__ChargerType",
+      "importance": 157.0
+    },
+    {
+      "feature": "num__day_of_week",
+      "importance": 152.0
+    },
+    {
+      "feature": "cat__Location_apartment",
+      "importance": 105.0
+    },
+    {
+      "feature": "cat__Location_public institution",
+      "importance": 87.0
+    },
+    {
+      "feature": "cat__Location_public area",
+      "importance": 81.0
+    },
+    {
+      "feature": "cat__Location_market",
+      "importance": 74.0
+    },
+    {
+      "feature": "cat__Location_hotel",
+      "importance": 63.0
+    }
+  ]
+}
